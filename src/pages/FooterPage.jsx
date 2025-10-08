@@ -63,15 +63,6 @@ const FooterPage = () => {
           </div>
         </div>
 
-        <div className="footer-col newsletter">
-          <h3>Stay updated</h3>
-          <p>Monthly insights on product engineering and cloud best practices.</p>
-          <form onSubmit={onSubmit} className="newsletter-form">
-            <input type="email" placeholder="Your email" required />
-            <button type="submit">Subscribe</button>
-          </form>
-          <small>No spam. Unsubscribe anytime.</small>
-        </div>
       </div>
 
       <div className="footer-bottom">

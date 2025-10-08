@@ -1,0 +1,208 @@
+/* About Page Layout */
+.about-container {
+  display: flex;
+  min-height: 100vh;
+  background: #fff;
+  position: relative;
+}
+
+/* Left Column - Text Content */
+.about-content {
+  flex: 1;
+  padding: 80px 40px 50px 40px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  background: #fff;
+  padding-top: 80px;
+}
+
+.about-text {
+  max-width: 400px;
+  width: 100%;
+}
+
+.about-heading {
+  margin-bottom: 30px;
+}
+
+.about-main-title {
+  font-size: 20px;
+  font-weight: 400;
+  color: #333;
+  margin: 0 0 8px 0;
+  line-height: 1.2;
+}
+
+.about-brand-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #000;
+  margin: 0 0 12px 0;
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.title-underline {
+  width: 50px;
+  height: 2px;
+  background: #000;
+  margin-bottom: 15px;
+}
+
+.about-section-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #000;
+  margin: 0 0 12px 0;
+  line-height: 1.2;
+}
+
+.section-underline {
+  width: 50px;
+  height: 2px;
+  background: #000;
+  margin-bottom: 20px;
+}
+
+.about-paragraph {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #333;
+  margin: 0 0 18px 0;
+  font-weight: 400;
+}
+
+.about-paragraph:last-child {
+  margin-bottom: 0;
+}
+
+/* Right Column - Team Image */
+.about-image-container {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 100px 30px 30px 30px;
+  background: #f8f9fa;
+  padding-top: 100px;
+}
+
+.about-image {
+  width: 100%;
+  max-width: 450px;
+  height: 350px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.team-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .about-container {
+    flex-direction: column;
+  }
+  
+  .about-content {
+    padding: 50px 30px 40px 30px;
+  }
+  
+  .about-image-container {
+    padding: 70px 30px 30px 30px;
+  }
+  
+  .about-image {
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-content {
+    padding: 40px 20px 30px 20px;
+  }
+  
+  .about-brand-title {
+    font-size: 28px;
+  }
+  
+  .about-section-title {
+    font-size: 20px;
+  }
+  
+  .about-paragraph {
+    font-size: 13px;
+  }
+  
+  .about-image-container {
+    padding: 55px 20px 20px 20px;
+  }
+  
+  .about-image {
+    height: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-content {
+    padding: 30px 15px 20px 15px;
+  }
+  
+  .about-brand-title {
+    font-size: 24px;
+  }
+  
+  .about-section-title {
+    font-size: 18px;
+  }
+  
+  .about-paragraph {
+    font-size: 12px;
+  }
+  
+  .about-image-container {
+    padding: 40px 15px 15px 15px;
+  }
+  
+  .about-image {
+    height: 200px;
+  }
+}
+
+/* Animation Enhancements */
+.about-text {
+  animation: slideInLeft 0.8s ease-out;
+}
+
+.about-image-container {
+  animation: slideInRight 0.8s ease-out;
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}

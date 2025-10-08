@@ -366,4 +366,69 @@
   .excellence-description {
     font-size: 0.9rem;
   }
+  
+  .excellence-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .excellence-btn {
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+  
+  .circular-ring {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .circular-logo-number {
+    font-size: 40px;
+  }
+  
+  .circular-logo-text {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .excellence-content {
+    padding: 15px 10px;
+    gap: 20px;
+  }
+  
+  .excellence-title-line1 {
+    font-size: 1.4rem;
+  }
+  
+  .excellence-title-line2 {
+    font-size: 1.8rem;
+  }
+  
+  .excellence-subtitle {
+    font-size: 1rem;
+  }
+  
+  .excellence-description {
+    font-size: 0.8rem;
+  }
+  
+  .excellence-btn {
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+  
+  .circular-ring {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .circular-logo-number {
+    font-size: 32px;
+  }
+  
+  .circular-logo-text {
+    font-size: 9px;
+  }
 }

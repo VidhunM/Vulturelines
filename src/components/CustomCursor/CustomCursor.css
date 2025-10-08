@@ -1,0 +1,89 @@
+/* Hide default cursor for most elements */
+* {
+  cursor: none !important;
+}
+
+/* Allow scroll functionality */
+.projects-scroll-container,
+.projects-scroll-container *,
+.scrollable,
+.scrollable * {
+  cursor: auto !important;
+}
+
+/* Custom cursor styles */
+.custom-cursor {
+  position: fixed;
+  width: 12px;
+  height: 12px;
+  background: #2af598;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: all 0.1s ease;
+  opacity: 0;
+}
+
+.custom-cursor.visible {
+  opacity: 1;
+}
+
+.custom-cursor.clicking {
+  transform: translate(-50%, -50%) scale(0.8);
+  background: #ff6a2b;
+}
+
+.custom-cursor.hovering {
+  transform: translate(-50%, -50%) scale(1.5);
+  background: #08aeea;
+}
+
+/* Removed cursor trail to prevent double dots */
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .custom-cursor {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .custom-cursor.hovering {
+    transform: translate(-50%, -50%) scale(1.3);
+  }
+  
+  /* Removed cursor trail mobile styles */
+}
+
+/* Ensure cursor is visible on all backgrounds */
+
+/* Animation for smooth movement */
+@keyframes cursorPulse {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.1);
+  }
+}
+
+.custom-cursor.visible {
+  animation: cursorPulse 2s ease-in-out infinite;
+}
+
+.custom-cursor.clicking,
+.custom-cursor.hovering {
+  animation: none;
+}
+
+/* Removed special effects for clean cursor */
+
+/* Ensure cursor works on all elements */
+body, html {
+  cursor: none !important;
+}
+
+/* Override any cursor styles that might interfere */
+button, a, input, textarea, select {
+  cursor: none !important;
+}

@@ -62,30 +62,6 @@
   border-radius: 999px;
 }
 
-.newsletter-form {
-  display: flex;
-  gap: 8px;
-  margin-top: 8px;
-}
-
-.newsletter-form input {
-  flex: 1;
-  min-width: 0;
-  padding: 10px 12px;
-  border-radius: 8px;
-  border: 1px solid rgba(255,255,255,0.2);
-  background: rgba(255,255,255,0.06);
-  color: #fff;
-}
-
-.newsletter-form button {
-  padding: 10px 16px;
-  border-radius: 8px;
-  border: 1px solid rgba(255,255,255,0.25);
-  background: rgba(255,255,255,0.12);
-  color: #fff;
-  cursor: pointer;
-}
 
 .footer-bottom {
   margin-top: auto;

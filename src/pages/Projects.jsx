@@ -1,86 +1,166 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Object } from '../components/Object';
-import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import './Body.css';
+import './Projects.css';
+
+const Projects = () => {
+  const [activeTab, setActiveTab] = useState('thermal');
+
+  const projectTabs = [
+    {
+      id: 'electrical',
+      title: 'ELECTRICAL',
+      active: false
+    },
+    {
+      id: 'thermal',
+      title: 'THERMAL',
+      active: true
+    }
+  ];
 
 const projects = [
   {
-    slug: 'shipment-tracking',
-    title: 'Live Shipment Tracking and Monitoring',
-    excerpt:
-      "Get a glimpse into every second of your freight's journey with 360-degree observation powered by smart AVL/IoT telemetry.",
-    image: '/Vultureline_img.png',
-  },
-  {
-    slug: 'driver-compliance',
-    title: 'Driver Compliance & Safety',
-    excerpt: 'Real-time safety scorecards and automated policy enforcement with actionable coaching insights.',
-    image: '/Vultureline_img.png',
-  },
-  {
-    slug: 'marketplace',
-    title: 'Digital Freight Marketplace',
-    excerpt: 'Seamless tendering and pricing with automated matching to trusted carriers and lanes.',
-    image: '/Vultureline_img.png',
-  },
-];
+      id: 1,
+      title: 'Infoziant',
+      subtitle: 'Empowering Digital Transformation with Data & Intelligence',
+      description: 'Infoziant helps organizations harness the power of analytics, cloud, and AI-driven solutions to streamline processes, enhance security, and unlock smarter business outcomes.'
+    },
+    {
+      id: 2,
+      title: 'Sunshine Education Academy',
+      subtitle: 'Inspiring Minds, Shaping Futures',
+      description: 'Sunshine Education Academy provides innovative learning experiences that ignite curiosity, nurture talent, and prepare students to excel in academics and life.'
+    },
+    {
+      id: 3,
+      title: 'The RISE',
+      subtitle: 'Redefining Innovation, Success, and Excellence',
+      description: 'The RISE stands as a beacon of progressive growth — building a culture that blends creativity, technology, and leadership to achieve meaningful impact.'
+    },
+    {
+      id: 4,
+      title: 'Reltime',
+      subtitle: 'Revolutionizing Digital Payments and Real-Time Transactions',
+      description: 'Reltime empowers financial ecosystems with blockchain-backed, real-time payment solutions designed for speed, transparency, and global scalability.'
+    },
+    {
+      id: 5,
+      title: 'Yes Panchi',
+      subtitle: 'Celebrating Handmade Creativity and Ethical Fashion',
+      description: 'Yes Panchi curates a beautiful blend of artistry and sustainability — offering handcrafted apparel and accessories that tell unique stories of Indian craftsmanship.'
+    },
+    {
+      id: 6,
+      title: 'WOW HR',
+      subtitle: 'Transforming Workplaces with Human-Centered Solutions',
+      description: 'WOW HR focuses on redefining human resources through technology, empathy, and innovation — helping businesses build happier, more productive teams.'
+    },
+    {
+      id: 7,
+      title: 'We Fly',
+      subtitle: 'Connecting Dreams to Destinations',
+      description: 'We Fly is dedicated to delivering seamless travel experiences, offering personalized flight services and end-to-end travel solutions for individuals and businesses.'
+    },
+    {
+      id: 8,
+      title: 'PLPB',
+      subtitle: 'Designing Experiences that Inspire and Engage',
+      description: 'PLPB blends strategy, creativity, and technology to craft immersive digital experiences that elevate brands and captivate audiences across every platform.'
+    }
+  ];
 
-const Projects = () => {
   return (
-    <div className="sidebar hero--right">
-      <div className="hero__title">
+    <div className="projects-container">
+      {/* Left Section - Content */}
+      <motion.div
+        className="projects-content"
+        initial={{ x: -50, opacity: 0 }}
+        animate={{ x: 0, opacity: 1 }}
+        transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+      >
+        <div className="content-panel">
+          {/* Projects Heading */}
         <motion.h1
-          className="hero__line accent"
-          initial={{ y: 18, opacity: 0 }}
+            className="projects-heading"
+            initial={{ y: 20, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
-          transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.6, delay: 0.2 }}
         >
-          PROJECTS
+            Projects
         </motion.h1>
-        <motion.h1
-          className="hero__line"
-          initial={{ y: 22, opacity: 0 }}
+
+          {/* Service Sub-heading */}
+          <motion.h2
+            className="service-subheading"
+            initial={{ y: 20, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ duration: 0.6, delay: 0.3 }}
+          >
+           
+          </motion.h2>
+
+          {/* Main Heading */}
+          <motion.h3
+            className="main-heading"
+            initial={{ y: 20, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ duration: 0.6, delay: 0.4 }}
+          >
+            Designing for brands of all<br />
+            sizes, across industries and<br />
+            borders
+          </motion.h3>
+
+          {/* Body Text */}
+          <motion.p
+            className="body-text"
+            initial={{ y: 20, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ duration: 0.6, delay: 0.5 }}
+          >
+            Discover firsthand experiences from our clients about their journey
+            with VultureLine® Agency — insights into our collaboration,
+            expertise, and results delivered.
+          </motion.p>
+
+          {/* Call-to-Action Link */}
+          <motion.a
+            href="#"
+            className="cta-link"
+            initial={{ y: 20, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
-          transition={{ duration: 0.6, delay: 0.05, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.6, delay: 0.6 }}
         >
           
-        </motion.h1>
+          </motion.a>
       </div>
+      </motion.div>
 
+      {/* Right Section - Projects List */}
       <motion.div
-        className="hero__panel hero__panel--solid"
-        initial={{ y: 16, opacity: 0 }}
-        animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.55, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
+        className="projects-list-section"
+        initial={{ x: 50, opacity: 0 }}
+        animate={{ x: 0, opacity: 1 }}
+        transition={{ duration: 0.8, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
       >
-        <div className="projects__snap js-scroll-exempt" role="region" aria-label="Projects list">
-          {projects.map((p, i) => (
-            <motion.section 
-              className="project__section" 
-              key={p.slug}
-              initial={{ x: 200, opacity: 0 }}
-              animate={{ x: 0, opacity: 1 }}
-              transition={{ 
-                duration: 1.0, 
-                delay: i * 0.4,
-                ease: [0.25, 0.46, 0.45, 0.94] 
-              }}
-            >
-              <h3 className="project__title">
-                {p.title}
-              </h3>
-              <div className="project__media">
-                <img src={p.image} alt={p.title} />
+        <div className="projects-scroll-container">
+          <div className="projects-list">
+            {projects.map((project, index) => (
+              <motion.div
+                key={project.id}
+                className="project-card"
+                initial={{ y: 20, opacity: 0 }}
+                animate={{ y: 0, opacity: 1 }}
+                transition={{ duration: 0.5, delay: 0.8 + (index * 0.1) }}
+              >
+                <h3 className="project-title">{project.title}</h3>
+                <h4 className="project-subtitle">{project.subtitle}</h4>
+                <p className="project-description">{project.description}</p>
+              </motion.div>
+            ))}
               </div>
-              <p className="project__excerpt">
-                {p.excerpt}
-              </p>
-              <div className="project__actions">
-                <Link className="project__more btn" to={`/projects/${p.slug}`}>Read More</Link>
-              </div>
-            </motion.section>
-          ))}
         </div>
       </motion.div>
 

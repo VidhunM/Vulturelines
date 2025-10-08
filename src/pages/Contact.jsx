@@ -108,6 +108,38 @@ const Contact = () => {
         </form>
       </motion.div>
 
+      {/* Contact Information Section */}
+      <motion.div
+        className="contact-info-section"
+        initial={{ x: 50, opacity: 0 }}
+        animate={{ x: 0, opacity: 1 }}
+        transition={{ duration: 0.8, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
+      >
+        <div className="contact-info-content">
+          <div className="inquiry-section">
+            <div className="inquiry-steps">
+              <div className="step-item">
+                <div className="step-circle">1</div>
+                <div className="step-content">
+                  <h3 className="step-question">Any Enquiry?</h3>
+                  <p className="step-email">info@vulturelines.com</p>
+                </div>
+              </div>
+              
+              <div className="step-connector"></div>
+              
+              <div className="step-item">
+                <div className="step-circle">2</div>
+                <div className="step-content">
+                  <h3 className="step-question">Get in Touch</h3>
+                  <p className="step-email">We'll respond within 24 hours</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </motion.div>
+
       <Object />
     </div>
   );

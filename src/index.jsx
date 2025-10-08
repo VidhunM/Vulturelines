@@ -17,6 +17,7 @@ import ScrollRouter from './components/ScrollRouter';
 import FooterPage from './pages/FooterPage';
 import ProjectsDetail from './pages/ProjectsDetail';
 import ServiceDetail from './pages/ServiceDetail';
+import CustomCursor from './components/CustomCursor';
 
 const ROUTES = ['/', '/excellence', '/service', '/service/:slug', '/projects', '/projects/:slug', '/about', '/contact', '/footer'];
 
@@ -35,6 +36,7 @@ const App = () => {
     <BrowserRouter>
       <ScrollRouter>
         <div className="container">
+          <CustomCursor />
           <RouteBackground />
           <Navbar />
           <RouteTransitions />
