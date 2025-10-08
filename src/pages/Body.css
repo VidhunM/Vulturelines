@@ -99,18 +99,18 @@
   background: linear-gradient(180deg, rgba(12,24,64,0.95), rgba(8,16,44,0.95));
 }
 
-/* Smaller panel for Service list */
+/* Larger panel for Service list */
 .service__panel {
-  width: 480px;
-  padding: 16px;
+  width: 580px;
+  padding: 20px;
 }
 
 /* Smaller service cards */
 .service__panel .project__section {
-  padding: 16px;
-  margin: 18px 0;
+  padding: 20px;
+  margin: 12px 0;
   border-radius: 12px;
-  min-height: 160px;
+  min-height: 180px;
 }
 
 .service__panel .project__title {
@@ -123,7 +123,7 @@
 }
 
 .service__panel .project__media img {
-  max-height: 140px;
+  max-height: 180px;
   border-radius: 8px;
 }
 
@@ -199,14 +199,14 @@
 
 /* Contact Form Styles */
 .contact__panel {
-  width: 450px;
+  width: 380px;
   max-width: calc(100% - 40px);
 }
 
 .contact__form {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 12px;
 }
 
 .form__group {
@@ -225,12 +225,12 @@
 
 .form__group input,
 .form__group textarea {
-  padding: 10px 14px;
+  padding: 8px 12px;
   border: 1px solid rgba(255,255,255,0.2);
-  border-radius: 8px;
+  border-radius: 6px;
   background: rgba(255,255,255,0.06);
   color: #fff;
-  font-size: 15px;
+  font-size: 14px;
   font-family: inherit;
   transition: all 0.3s ease;
   backdrop-filter: blur(8px);
@@ -251,16 +251,16 @@
 
 .form__group textarea {
   resize: vertical;
-  min-height: 100px;
+  min-height: 80px;
 }
 
 .contact__submit {
-  padding: 14px 24px;
+  padding: 12px 20px;
   background: linear-gradient(135deg, #ff6a2b, #ff8a3d);
   border: none;
-  border-radius: 8px;
+  border-radius: 6px;
   color: #fff;
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.3s ease;
