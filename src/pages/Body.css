@@ -134,7 +134,7 @@
 
 /* Modifiers to mirror sides */
 .hero--left .hero__title { left: 0; right: auto; text-align: left; }
-.hero--left .hero__panel { right: 0; left: auto; margin-left: 0; margin-right: 20px; }
+.hero--left .hero__panel { right: 0; left: auto; margin-left: 0; margin-right: 80px; }
 
 /* Service Detail Page Scroll Fix */
 .sidebar.hero--left {
