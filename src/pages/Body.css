@@ -1,0 +1,244 @@
+.body-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar {
+  position: relative;
+  min-height: 100vh;
+  z-index: 1;
+  display: block;
+}
+
+.services-section {
+  margin-top: 0;
+}
+
+
+.hero__title {
+  position: absolute;
+  right: 0;
+  top: 60px;
+  text-align: right;
+}
+.hero__line {
+  font-size: 86px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  line-height: 0.92;
+}
+.hero__line.accent { color: #ff6a2b; }
+
+/* Centered big title */
+.hero__line--center {
+  position: fixed;
+  left: 12%;
+  top: 18%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  white-space: nowrap; /* keep VULTURE LINES on a single line */
+  font-size: 120px;
+  font-weight: 700;
+  line-height: 1;
+  z-index: 5;
+}
+
+@media (max-width: 620px) {
+  .hero__line--center {
+    font-size: 56px;
+    top: 28%;
+  }
+}
+
+/* Flowing green gradient animation for VULTURE */
+.text-flow--green {
+  background: linear-gradient(90deg, #2af598, #08aeea, #2af598);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  background-size: 200% auto;
+  animation: flowGreen 2.6s linear infinite;
+}
+
+@keyframes flowGreen {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* Right side VULTURE LINES text */
+.hero__line--right {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: right;
+  font-size: 48px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.hero__panel {
+  position: absolute;
+  left: 0;
+  bottom: 40px;
+  width: 520px;
+  max-width: calc(100% - 40px);
+  margin-left: 20px;
+  padding: 24px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.12);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+  backdrop-filter: blur(8px);
+}
+.hero__panel--solid {
+  background: linear-gradient(180deg, rgba(12,24,64,0.95), rgba(8,16,44,0.95));
+}
+
+/* Larger panel for Service list */
+.service__panel {
+  width: 580px;
+  padding: 20px;
+}
+
+/* Bigger service cards */
+.service__panel .project__section {
+  padding: 28px;
+  margin: 18px 0;
+  border-radius: 16px;
+  min-height: 260px;
+}
+
+.service__panel .project__title {
+  font-size: 22px;
+  margin-bottom: 14px;
+}
+
+.service__panel .project__media {
+  margin-bottom: 12px;
+}
+
+.service__panel .project__media img {
+  max-height: 260px;
+  border-radius: 12px;
+}
+
+.service__panel .project__excerpt {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* Modifiers to mirror sides */
+.hero--left .hero__title { left: 0; right: auto; text-align: left; }
+.hero--left .hero__panel { right: 0; left: auto; margin-left: 0; margin-right: 20px; }
+
+.hero--right .hero__title { right: 0; left: auto; text-align: right; }
+.hero--right .hero__panel { left: 0; right: auto; margin-right: 0; margin-left: 20px; }
+.hero__panel p {
+  color: rgba(255,255,255,0.9);
+  font-size: 16px;
+  line-height: 24px;
+}
+.hero__cta {
+  margin-top: 16px;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Contact Form Styles */
+.contact__panel {
+  width: 520px;
+  max-width: calc(100% - 40px);
+}
+
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form__group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form__group label {
+  color: rgba(255,255,255,0.9);
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form__group input,
+.form__group textarea {
+  padding: 12px 16px;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 8px;
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  font-size: 16px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(8px);
+}
+
+.form__group input:focus,
+.form__group textarea:focus {
+  outline: none;
+  border-color: #ff6a2b;
+  background: rgba(255,255,255,0.1);
+  box-shadow: 0 0 0 3px rgba(255,106,43,0.1);
+}
+
+.form__group input::placeholder,
+.form__group textarea::placeholder {
+  color: rgba(255,255,255,0.5);
+}
+
+.form__group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.contact__submit {
+  padding: 14px 24px;
+  background: linear-gradient(135deg, #ff6a2b, #ff8a3d);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 8px;
+}
+
+.contact__submit:hover {
+  background: linear-gradient(135deg, #ff8a3d, #ff6a2b);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(255,106,43,0.3);
+}
+
+.contact__submit:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 620px) {
+  .sidebar {
+    height: 100%;
+  }
+  .hero__title { right: 10px; top: 80px; }
+  .hero__line { font-size: 48px; }
+  .hero__panel { left: 10px; right: 10px; width: auto; bottom: 20px; margin-left: 0; }
+}

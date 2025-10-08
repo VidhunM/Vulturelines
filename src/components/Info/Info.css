@@ -1,0 +1,70 @@
+.product-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.left__sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 300px;
+}
+
+.left__sidebar p {
+  font-weight: lighter;
+  font-size: 16 px;
+  line-height: 24px;
+  color: rgba(255, 255, 255, 0.788);
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.hamburger-menu {
+  cursor: pointer;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hamburger-line {
+  width: 25px;
+  height: 3px;
+  background-color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.hamburger-menu:hover .hamburger-line {
+  background-color: #cccccc;
+}
+
+.price {
+  padding: 10px 0px;
+  color: white;
+}
+
+.left__sidebar button {
+  padding: 24px 48px;
+  border-style: solid;
+  border-width: 2px;
+  border-color: black;
+  background: #101010;
+  color: #fff;
+  font-weight: bolder;
+  letter-spacing: 4px;
+  transition: 0.35s;
+  cursor: pointer;
+}
+
+.left__sidebar button:hover {
+  background-color: transparent;
+  border-color: white;
+  color: white;
+}
+
+@media (max-width: 620px) {
+  .left__sidebar {
+    align-items: center;
+  }
+}

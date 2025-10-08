@@ -1,0 +1,28 @@
+.right__sidebar {
+  text-align: right;
+}
+
+.hamburger-menu {
+  cursor: pointer;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hamburger-line {
+  width: 25px;
+  height: 3px;
+  background-color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.hamburger-menu:hover .hamburger-line {
+  background-color: #cccccc;
+}
+
+@media (max-width: 620px) {
+  .right__sidebar {
+    display: none;
+  }
+}

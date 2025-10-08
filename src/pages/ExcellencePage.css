@@ -1,0 +1,369 @@
+.excellence-page {
+  min-height: 100vh;
+  background-color: #1A242D;
+  position: relative;
+  display: block;
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  z-index: 10;
+  width: 100%;
+  border: 5px solid #2af598; /* Green debug border */
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+.excellence-header-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #2af598;
+  z-index: 10;
+}
+
+.excellence-content {
+  display: flex;
+  min-height: 100vh;
+  padding: 60px 40px;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+/* Left Column */
+.excellence-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.excellence-title {
+  font-family: 'Times New Roman', serif;
+  color: white;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.excellence-title-line1 {
+  display: block;
+  font-size: 3.5rem;
+  font-weight: 300;
+  margin-bottom: 10px;
+}
+
+.excellence-title-line2 {
+  display: block;
+  font-size: 5rem;
+  font-weight: 700;
+}
+
+.excellence-logo-section {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.excellence-circular-logo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: #1A242D;
+  border: 2px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.circular-logo-content {
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.circular-logo-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 5px;
+}
+
+.circular-logo-text {
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+.circular-logo-outer {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.6rem;
+  letter-spacing: 2px;
+  white-space: nowrap;
+  color: white;
+}
+
+.excellence-company-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.company-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.company-logo-icon {
+  width: 50px;
+  height: 50px;
+  position: relative;
+}
+
+.logo-n-shape {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.logo-n-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  background-color: white;
+  clip-path: polygon(0 0, 100% 0, 60% 100%, 0 100%);
+}
+
+.logo-n-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  background-color: #FF6A2B;
+  clip-path: polygon(40% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.company-logo-text {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-separator {
+  width: 1px;
+  height: 30px;
+  background-color: white;
+}
+
+.logo-text-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.logo-text-prefix {
+  font-size: 0.9rem;
+  color: #CCCCCC;
+  font-weight: 300;
+}
+
+.logo-text-main {
+  font-size: 1.5rem;
+  color: white;
+  font-family: 'Times New Roman', serif;
+  font-weight: 700;
+}
+
+/* Right Column */
+.excellence-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding-top: 20px;
+}
+
+.excellence-green-dot {
+  width: 12px;
+  height: 12px;
+  background-color: #2af598;
+  border-radius: 50%;
+  align-self: center;
+  margin-bottom: 10px;
+}
+
+.excellence-subtitle {
+  font-size: 1.8rem;
+  color: white;
+  font-weight: 400;
+  line-height: 1.3;
+  margin: 0;
+  text-align: center;
+}
+
+.excellence-description {
+  font-size: 1rem;
+  color: white;
+  line-height: 1.6;
+  margin: 0;
+  text-align: left;
+}
+
+.excellence-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.excellence-btn {
+  background-color: #1A242D;
+  border: 1px solid;
+  color: white;
+  padding: 15px 25px;
+  font-size: 1rem;
+  font-weight: 400;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.excellence-btn--our-people {
+  border-color: #2af598;
+}
+
+.excellence-btn--join-team {
+  border-color: white;
+}
+
+.excellence-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.btn-dots {
+  display: flex;
+  gap: 4px;
+}
+
+.btn-dots span {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: currentColor;
+}
+
+.excellence-btn--our-people .btn-dots span {
+  color: #2af598;
+}
+
+.excellence-btn--join-team .btn-dots span {
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .excellence-content {
+    flex-direction: column;
+    gap: 40px;
+    padding: 40px 30px;
+  }
+  
+  .excellence-left {
+    order: 2;
+  }
+  
+  .excellence-right {
+    order: 1;
+  }
+  
+  .excellence-title-line1 {
+    font-size: 2.5rem;
+  }
+  
+  .excellence-title-line2 {
+    font-size: 3.5rem;
+  }
+  
+  .excellence-subtitle {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .excellence-content {
+    padding: 30px 20px;
+    gap: 30px;
+  }
+  
+  .excellence-title-line1 {
+    font-size: 2rem;
+  }
+  
+  .excellence-title-line2 {
+    font-size: 2.8rem;
+  }
+  
+  .excellence-subtitle {
+    font-size: 1.3rem;
+  }
+  
+  .excellence-logo-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  
+  .excellence-circular-logo {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .circular-logo-number {
+    font-size: 2rem;
+  }
+  
+  .excellence-buttons {
+    gap: 12px;
+  }
+  
+  .excellence-btn {
+    padding: 12px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .excellence-content {
+    padding: 20px 15px;
+  }
+  
+  .excellence-title-line1 {
+    font-size: 1.8rem;
+  }
+  
+  .excellence-title-line2 {
+    font-size: 2.4rem;
+  }
+  
+  .excellence-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .excellence-description {
+    font-size: 0.9rem;
+  }
+}

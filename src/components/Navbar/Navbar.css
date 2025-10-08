@@ -1,0 +1,118 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100px;
+}
+
+.nav__left {
+  display: flex;
+  align-items: center;
+}
+
+.logo,
+.next {
+  display: flex;
+  align-items: center;
+  line-height: 80px;
+  padding-right: 100px;
+  cursor: pointer;
+}
+
+/* Logo image sizing */
+.logo img {
+  height: 56px;
+  width: auto;
+  display: block;
+  transform: translateY(-3px); /* nudge logo slightly upward */
+}
+
+.menu-toggle {
+  margin-left: auto;
+  margin-right: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.25);
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  cursor: pointer;
+  transition: transform 200ms ease, background 200ms ease;
+}
+.menu-toggle:hover {
+  background: rgba(255,255,255,0.12);
+}
+.menu-toggle.open {
+  transform: rotate(90deg);
+}
+
+/* Backdrop overlay */
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.0);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 220ms ease;
+}
+.menu-overlay.open {
+  background: rgba(0,0,0,0.45);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Off-canvas panel */
+.nav__right {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 280px;
+  background: linear-gradient(180deg, rgba(0,0,0,0.92), rgba(0,0,0,0.8));
+  backdrop-filter: blur(6px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+  transform: translateX(100%);
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 1000;
+  box-shadow: -8px 0 24px rgba(0,0,0,0.25);
+}
+
+.nav__right.open {
+  transform: translateX(0);
+}
+
+.right__sidebar a {
+  display: block;
+  padding: 12px 24px;
+  transform: translateX(12px);
+  opacity: 0.85;
+  transition: transform 220ms ease, opacity 220ms ease, color 180ms ease;
+}
+
+.nav__right.open .right__sidebar a {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.right__sidebar a:hover {
+  color: #90cdf4;
+}
+
+.watch,
+.cart {
+  display: none;
+}
+
+.fa-play {
+  display: none;
+}
+
+@media (max-width: 620px) {
+  .nav {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+}
