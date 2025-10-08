@@ -102,7 +102,7 @@ const ServiceDetail = () => {
       </div>
       
 
-	  <div style={{ marginTop: 20 }}>
+	  <div style={{ marginTop: 40 }}>
 		<p style={{ margin: '0 0 15px 0', fontSize: 13, opacity: 0.9, maxWidth: 600 }}>{service.excerpt}</p>
 		
 		{/* Service-specific content below heading */}
