@@ -101,8 +101,8 @@
 
 /* Larger panel for Service list */
 .service__panel {
-  width: 580px;
-  padding: 20px;
+  width: 480px;
+  padding: 16px;
 }
 
 /* Smaller service cards */
