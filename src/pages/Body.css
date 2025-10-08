@@ -105,31 +105,31 @@
   padding: 20px;
 }
 
-/* Bigger service cards */
+/* Smaller service cards */
 .service__panel .project__section {
-  padding: 28px;
-  margin: 18px 0;
-  border-radius: 16px;
-  min-height: 260px;
+  padding: 20px;
+  margin: 12px 0;
+  border-radius: 12px;
+  min-height: 180px;
 }
 
 .service__panel .project__title {
-  font-size: 22px;
-  margin-bottom: 14px;
+  font-size: 18px;
+  margin-bottom: 10px;
 }
 
 .service__panel .project__media {
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
 
 .service__panel .project__media img {
-  max-height: 260px;
-  border-radius: 12px;
+  max-height: 180px;
+  border-radius: 8px;
 }
 
 .service__panel .project__excerpt {
-  font-size: 16px;
-  line-height: 24px;
+  font-size: 14px;
+  line-height: 20px;
 }
 
 /* Modifiers to mirror sides */
